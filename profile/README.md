@@ -67,7 +67,7 @@ This `.github` repository serves as the central governance hub for all public pr
 
 ---
 
-## Sponsorship and Voluntary Support (Dakshina)
+## Sponsorship and Voluntary Support 
 
 <div align="center">
   <p><em>Contributions directly fund open Spiritual Knowledge System research, privacy-first browser extensions, and non-profit digital initiatives at Shriradhakrishnasharnam Informatics.</em></p>

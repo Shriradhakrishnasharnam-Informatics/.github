@@ -1,4 +1,9 @@
-# GitHub Sponsors (organization + optional personal account)
+# GitHub Sponsors (Organization + Personal)
 github: [shriradhakrishnasharnam-informatics, Shriradhakrishnasharnam]
-# Optional: add up to 4 custom funding URLs (always wrap https:// URLs in quotes)
-# custom: ["https://www.paypal.me/yourusername", "https://shriradhakrishnasharnam-informatics.github.io"]
+
+# External Links (up to 4 custom URLs — wrapped in quotes because URLs contain ":")
+custom:
+  - "https://buymeacoffee.com/Shriradhakrishn"
+  - "https://www.patreon.com/c/shriradhakrishnasharnam"
+  - "https://www.paypal.com/paypalme/Shriradhakrishnasrnm"
+  - "https://shriradhakrishnasharnam-informatics.github.io"

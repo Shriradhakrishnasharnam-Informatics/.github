@@ -48,7 +48,7 @@
 1. **Local-First Privacy:** User data remains stored locally via IndexedDB with single-action JSON backup and restore.
 2. **Zero Commercial Clutter:** No intrusive advertisements, no third-party behavioral tracking, and no mandatory sign-in walls.
 3. **Trilingual Accessibility:** Complete localization across Hindi, English, and Classical Sanskrit, designed for legibility across standard and grayscale displays.
-4. **Transparent Governance:** Publicly auditable source code distributed under the AGPLV3 License.
+4. **Transparent Governance:** Publicly auditable source code distributed under the GNU AGPLv3 (or later) license with Commercial Dual-Licensing and Section 7(e) Trademark Reservation.
 
 ---
 
